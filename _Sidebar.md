@@ -1,41 +1,41 @@
-# Home
+# [[Home]]
 
-## DNS
+### [[DNS]]
 
-## FTP
+### [[FTP]]
 
-## GIT
+### [[GIT]]
 
-## HTTP
+### [[HTTP]]
 
-## ICMP
+### [[ICMP]]
 
-## IMAP
+### [[IMAP]]
 
-## Kubernetes
+### [[Kubernetes]]
 
-## LDAP
+### [[LDAP]]
 
-## MySQL
+### [[MySQL]]
 
-## [[Noop]]
+### [[Noop]]
 
-## POP3
+### [[POP3]]
 
-## PostgreSQL
+### [[PostgreSQL]]
 
-## RDP
+### [[RDP]]
 
-## SMB
+### [[SMB]]
 
-## SMTP
+### [[SMTP]]
 
-## SNMP
+### [[SNMP]]
 
-## SSH
+### [[SSH]]
 
-## TCP
+### [[TCP]]
 
-## VNC
+### [[VNC]]
 
-## WINRM
+### [[WINRM]]
