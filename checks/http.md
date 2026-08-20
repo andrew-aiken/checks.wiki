@@ -3,9 +3,12 @@
 The check makes a HTTP call to an endpoint.
 
 If the request is make with `HTTPS` the `Port` must also align with the change.
+
 The [method](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods) of the request can be set with `Method`.
-When `MatchCode` is specified the response from the server is compared against the `Code` parameter.
 `Headers` and a `Body` can be added to the request.
+
+When `MatchCode` is specified the response from the server is compared against the `Code` parameter.
+
 When the parameter `Redirects` is set to true the request will follow redirects (301), this can redirect to using HTTPS or another page.
 
 ## Parameters
