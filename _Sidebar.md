@@ -11,7 +11,7 @@
 - [[Kubernetes]]
 - [[LDAP]]
 - [[MySQL]]
-- [[Noop]]
+- [[NOOP]]
 - [[POP3]]
 - [[PostgreSQL]]
 - [[RDP]]

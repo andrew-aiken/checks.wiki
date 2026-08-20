@@ -1,5 +1,8 @@
 # FTP Check
 
+The check attempts to login to a FTP server.
+If the `File` parameter is set attempt to retrieve the specific file and compare its contents against optional regex or hash.
+
 ## Parameters
 
 | Parameter        | Description                                                                           | Default  |
