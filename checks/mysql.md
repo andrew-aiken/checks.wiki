@@ -1,5 +1,13 @@
 # MySQL Check
 
+This check attempts to connect to a MySQL or MariaDB database server.
+
+---
+
+`Query` is a full SQL command that will be executed once connected to the database.
+
+If `MatchContent` is set compare the result of the `Query` against the `ContentRegex`.
+
 ## Parameters
 
 | Parameter    | Description                                                       | Default  |

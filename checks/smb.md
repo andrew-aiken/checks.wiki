@@ -1,5 +1,12 @@
 # SMB Check
 
+This check attempts to connect to a file share.
+
+---
+
+If `File` is specified attempt to retrieve it from the server.
+`MatchContent` and `MatchContentHash` will compare against the files contents.
+
 ## Parameters
 
 | Parameter        | Description                                         | Default  |

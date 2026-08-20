@@ -1,5 +1,15 @@
 # WinRM Check
 
+This check attempts to connect to a Windows server and run a command on it.
+
+---
+
+The authentication `TransportProtocol` can be either **ntlm** or **kerberos**.
+When `Hostname` and `Realm` are needed when connecting over kerberos.
+
+When `Command` is specified attempt to run it against the host.
+`MatchContent` compares the commands results againsts the `ContentRegex`.
+
 ## Parameters
 
 | Parameter         | Description                                                                | Default  |

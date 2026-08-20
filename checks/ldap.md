@@ -1,5 +1,11 @@
 # LDAP Check
 
+This check attempts to authenticate to a directory server.
+
+---
+
+If the `Username` field is **not** in a LDIF format (`cn=admin,dc=example,dc=org`), it gets appended with the `Domain` field (`username@domain`).
+
 ## Parameters
 
 | Parameter      | Description                                    | Default  |

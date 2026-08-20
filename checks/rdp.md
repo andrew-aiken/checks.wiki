@@ -1,5 +1,11 @@
 # RDP Check
 
+This check attempts to authenticate to a server running RDP.
+
+---
+
+If `Domain` is specified attempt to connect as an AD user.
+
 ## Parameters
 
 | Parameter | Description                          | Default  |

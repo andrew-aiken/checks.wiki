@@ -1,5 +1,11 @@
 # VNC Check
 
+This check attempts to connect to a VNC server
+
+---
+
+When `MatchHostname` is set compare the VNCs desktop name.
+
 ## Parameters
 
 | Parameter     | Description                               | Default  |

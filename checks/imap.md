@@ -1,10 +1,19 @@
 # IMAP Check
 
+This check attempts to retrieve a message from a users mail server inbox.
+
+---
+
+When `MatchMailCount` is set to a non-zero value will test if the users inbox contains exactly that amount of emails, if not does not pass.
+
+When `MailID` is set to a non-zero value attempt to retrieve the email with that index.
+`MatchSubject` and `MatchBody` can be used to compare againsts the returned messages contents.
+
 ## Parameters
 
 | Parameter      | Description                                        | Default |
 | :------------- | -------------------------------------------------- | :-----: |
-| Host           | IP or hostname of the host to send the mail to     | REQUIRE |
+| Host           | IP or hostname of the mail server                  | REQUIRE |
 | Username       | User that is sending the mail                      | REQUIRE |
 | Inbox          | Inbox of the mail server to connect to             | REQUIRE |
 | Port           | TCP port number to connect to                      |   143   |

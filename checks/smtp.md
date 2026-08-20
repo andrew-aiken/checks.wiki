@@ -1,6 +1,10 @@
 # SMTP Check
 
-## Parameters
+This check sends an email to a mail server.
+
+---
+
+## Parameter
 
 | Parameter      | Description                                     | Default  |
 | :------------- | ----------------------------------------------- | :------: |
@@ -10,7 +14,7 @@
 | Port           | TCP port number to connect to                   |    25    |
 | Username       | User that is sending the email                  |          |
 | Password       | The users password                              |          |
-| Subject        | Subject of the email                            |          |
-| Body           | Body of the email                               |          |
+| Subject        | Subject of the email                            | Subject  |
+| Body           | Body of the email                               |   Body   |
 | Encrypted      | If the connection should be encrypted           |  false   |
 | SkipVerifyCert | Whether to verify the server's TLS certificate  |  false   |

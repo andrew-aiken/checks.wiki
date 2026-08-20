@@ -1,5 +1,23 @@
 # Kubernetes Check
 
+This check attempts to connect to a Kubernetes clusters API server.
+
+---
+
+Four methods of authentication are supported:
+- None (no auth)
+- `Username` & `Password`
+- `Token` (bearer)
+- Certificate based (`KeyBase64` & `CertBase64`)
+
+When `MatchMinorVersion` is set compare the minor version of the cluster against its value.
+
+The `Query` parameter can be set to perform addition simple list API actions.
+Currently only the following queries are supported:
+
+- namespace
+- pod
+
 ## Parameters
 
 | Parameter         | Description                                | Default  |

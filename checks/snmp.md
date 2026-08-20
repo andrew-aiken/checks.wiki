@@ -1,5 +1,17 @@
 # SNMP Check
 
+This check connects to an application serving SNMP and retrieves one of its metrics.
+
+---
+
+All three SNMP `Version` are supported: 1, 2c, 3.
+
+Version 2c supported authentication with a `CommunityString`.
+
+Version 3 authentication usese `Username`, `AuthPassphrase` and `PrivacyPassphrase`.
+
+`MatchContent` compares the response value againsts the `ContentRegex`.
+
 ## Parameters
 
 | Parameter         | Description                                                             | Default  |
