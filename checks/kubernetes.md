@@ -1,0 +1,17 @@
+# Kubernetes Check
+
+## Parameters
+
+| Parameter         | Description                                | Default  |
+| :---------------- | ------------------------------------------ | :------: |
+| Host              | IP or hostname of the kubernetes apiserver | REQUIRED |
+| Port              | Kubernetes apiserver port                  |   6443   |
+| Username          | User to authenticate with                  |          |
+| Password          | Users password                             |          |
+| Token             | Token for bearer authentication            |          |
+| TLSSkipVerify     | Skip validation of the servers certificate |  false   |
+| CABase64          | Base64 encoded server certificate          |          |
+| KeyBase64         | Base64 encoded client key                  |          |
+| CertBase64        | Base64 encoded client certificate          |          |
+| MatchMinorVersion | Just the minor version of the apiserver    |          |
+| Query             | Additional simple check against an API     |          |

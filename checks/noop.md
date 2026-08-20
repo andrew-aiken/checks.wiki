@@ -2,6 +2,6 @@
 
 ## Parameters
 
-| Parameter | Description                   | Default |  JSON  |
-| :-------: | ----------------------------- | :-----: | :----: |
-|   Pass    | Whether the check should pass |  true   | `pass` |
+| Parameter | Description                   | Default |
+| :-------: | ----------------------------- | :-----: |
+|   Pass    | Whether the check should pass |  true   |
