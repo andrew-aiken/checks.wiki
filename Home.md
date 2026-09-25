@@ -1,5 +1,3 @@
-# Home
-
 Check definition and parameters can be found on the right
 
 ## Shared Parameters
