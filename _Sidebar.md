@@ -15,6 +15,7 @@
 - [[POP3]]
 - [[PostgreSQL]]
 - [[RDP]]
+- [[Redis]]
 - [[SMB]]
 - [[SMTP]]
 - [[SNMP]]
