@@ -16,6 +16,7 @@
 - [[PostgreSQL]]
 - [[RDP]]
 - [[Redis]]
+- [[SIP]]
 - [[SMB]]
 - [[SMTP]]
 - [[SNMP]]
