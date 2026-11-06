@@ -25,7 +25,7 @@ The files content can be compared against a regex or hash.
 | :--------------- | ----------------------------------------------------------------- | :------: |
 | Host             | IP or FQDN of the git server                                      | REQUIRED |
 | Path             | Repository path to append to the host                             | REQUIRED |
-| Port             | TCP port number the git server is listening on                    |    22    |
+| Port             | TCP port number the git server is listening on                    |          |
 | Username         | User to authenticate to the git repository                        |          |
 | Password         | The users password                                                |          |
 | Token            | Token used for authentication                                     |          |
@@ -41,3 +41,29 @@ The files content can be compared against a regex or hash.
 | ContentRegex     | Regex to match against the content of the returned file           |   `.*`   |
 | MatchContentHash | Whether or not to match a hash of the file contents               |  false   |
 | ContentHash      | The sha3-256 hash digest of the files contents                    |          |
+
+## Examples
+
+```json
+{
+  "host": "github.com",
+  "port": 443,
+  "path": "andrew-aiken/andrew-aiken.git",
+  "protocol": "https",
+  "branch": "default"
+}
+```
+
+```json
+{
+  "host": "github.com",
+  "port": 22,
+  "path": "andrew-aiken/andrew-aiken.git",
+  "key": "-----BEGIN OPENSSH PRIVATE KEY-----\nAAAAAXXXXXXXXXXXFsAQI=\n-----END OPENSSH PRIVATE KEY-----",
+  "protocol": "ssh",
+  "branch": "default",
+  "file": "README.md",
+  "matchContent": true,
+  "contentRegex": ".*About.*"
+}
+```
