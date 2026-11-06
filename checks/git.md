@@ -6,11 +6,11 @@ The check attempts to connect to a remote Git server and clone a repository.
 
 Only the `Host` (github.com) and `Path` (/git-fixtures/basic.git) parameters are required for the minimal check.
 
-Only two authentication methods are provided:
+Authentication methods are provided:
 
 - Username & Password
 - Token
-- ~~Key~~ (Not currently supported)
+- Key
 
 Either **https** or **ssh** `Protocols` connections can be made.
 The `Branch` and `Tag` parameters are exclusive to each other.
@@ -31,6 +31,7 @@ The files content can be compared against a regex or hash.
 | Token            | Token used for authentication                                     |          |
 | Protocol         | How to connect to the git server                                  |  https   |
 | Branch           | Target branch to checkout                                         |   main   |
+| Key              | SSH private key used for authentication                           |          |
 | Tag              | Target tag to checkout                                            |          |
 | TLSSkipVerify    | Whether to skip verification of the server's TLS certificate      |  false   |
 | MatchHeadHash    | Whether or not to compare the head commit hash                    |  false   |
